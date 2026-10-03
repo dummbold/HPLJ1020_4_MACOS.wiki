@@ -22,26 +22,53 @@ Der Router wird dann eine IP vergeben und ihr könnt euch im Terminal mit:
 
 `ssh username@{IP}`
 
-auf eurem Pi anmelden. Der Eingabepromt ändert sich auf grün und zeigt jetzt nicht mehr den Namen eures Rechners, sondern den eures Pi. Ihr seid drin. Alles weitere passiert hier.
+auf eurem Pi anmelden. Der Eingabeprompt ändert sich auf grün und zeigt jetzt nicht mehr den Namen eures Rechners, sondern den eures Pi. Ihr seid drin. Alles weitere passiert hier.
 
 ## Installation von CUPS
 
-Lasst euch von der KI erklären was ihr tun müsst!
-
-Normalerweise hängt der Raspi im Netz
+Lasst euch von der KI erklären was ihr tun müsst! Die gibt euch die kompletten Befehlszeilen aus für Systemupdate und Installation von CUPS.
 
 WICHTIG: Ihr könnt während der Installation die hplib installieren oder foo2zfs. Ersteres ist die offizielle Bibliothek von Hewlett-Packard, die Bibliothek mit dem Namen der sich liest als sei die Katze über die Tastatur gehuscht ist ein GitHub-Projekt. 
 
 _Ihr MÜSST ZWINGEND auf dem Raspberry foo2zfs installieren!_ 
 
-Der Raspi hat einen ARM-Prozessor und hplib ist nicht für ARM kompiliert. Das es kein freies Projekt ist wäre das eine Aufgabe von HP - haben sie aber nicht gemacht. Falls euch die KI nicht fragt was ihr installieren wollt macht sie darauf aufmerksam. (Diese Erkenntnis hat mich mehrere Stunden wertvolle Lebenszeit gekostet!)
+Der Raspi hat einen ARM-Prozessor und hplib ist nicht für ARM kompiliert. Da es kein freies Projekt ist wäre das eine Aufgabe von HP - haben sie aber nicht gemacht. Falls euch die KI nicht fragt was ihr installieren wollt macht sie darauf aufmerksam. (Diese Erkenntnis hat mich mehrere Stunden wertvolle Lebenszeit gekostet!)
 
-Denkt auch daran einen automatischen Start von CUPS einzurichten, damit 
-
+Denkt auch daran einen automatischen Start von CUPS einzurichten, damit beim Hochfahren CUPS sofort gestartet wird!
 
 ## Installation des Display-Treibers
 
+Hier muss ich ein wenig in die Theorie gehen (sofern ich es selbst verstanden habe). Es ist hochkomplex und es hat viele Stunden gekostet es grundlegend zu verstehen. Falls ein Experte das hier liest und einen Fehler findet sagt es mir gerne, damit ich es präzisieren kann.
+
 ### Grundlegendes
+
+Ziel: Das Display soll drei Druckerzustände anzeigen
+
+- IDLE: Der Drucker chillt und zeigt dabei ein paar Systeminformationen in einer Laufschrift an.
+- DATA: CUPS erhält einen Druckjob und bereitet ihn auf. Das Display zeigt DATA und eine Animation.
+- PRINT: Der Druck beginnt. Das Display zeigt PRINT n/m (gedruckte Seiten/#Gesamt) sowie einen Verlaufsbalken.
+
+Um das zu realisieren muss ein Python-Programm entwickelt werden. Es liegt hier im Repo und heißt oled_status.py. Dieses Programm müsst ihr auf den Pi spielen und ihr müsst auch dafür einen Autostart einrichten, damit es genau wie CUPS nach einem Rechnerneustart gleich mit hochfährt.
+
+Ihr könnt auch mit einem Editor wie nano in das Programm hineinschauen und z.B. den Namen des Druckers ändern. Es ist nicht kompiliert!
+
+Jetzt müssen wir in die technische Tiefe abtauchen:
+
+Die Systemwerte die die IDLE-Laufschrift anzeigt holt sich unser Programm aus dem LINUX-System. Kein Problem!
+Die Informationen dass ein Druckjob bei CUPS gelandet ist und aufbereitet wird und auch das Senden der fertigen Seiten an den Drucker und die Seitenzahl liefert CUPS. Auch die können ohne Probleme von unserem Script abgefischt werden.
+
+Als wirklich komplex hat sich die eventgesteuerte Anzeige des Druckvorgangs erwiesen. Wir wollen ja im Display sehen wenn eine Seite fertig gedruckt ist und der Zähler der gedruckten Seiten soll nach oben zählen.
+
+Diese Information erhalten wir aber nicht über CUPS!
+
+Glaubt mir oder nicht - es war ein stundenlanger Ritt zusammen mit der KI den Datenfluss zwischen CUPS und dem Drucker zu analysieren, bis wir eine Lösung gefunden haben.
+
+Ihr müsst euch vorstellen, dass bei dem gesamten Aufbereitungsprozess mehrere Programme beteiligt sind, die Daten verarbeiten und weiterreichen. Innerhalb dieser Kette – das haben wir schließlich herausgefunden – wird eine Rückmeldung des Druckers ("Seite fertig gedruckt") empfangen und verarbeitet. Aber wie kommen wir an diese Information?
+
+Nun, wir nutzen quasi einen "man-in-the-middle". Wir haben ein Programm in die Kette gesetzt (foo2zfs_monitor.py) das die Daten holt und weiterleitet, aber auch die Information "Seite fertig gedruckt" kopiert und unserem Steuerprogramm zur Verfügung stellt. also quasi ein Postbote, der eine bestimmte Information mitliest. Das sieht so aus:
+
+<img width="638" height="97" alt="diagram" src="https://github.com/user-attachments/assets/b6abb30d-49b4-41f6-8c81-1cdc19d959e7" />
+
 
 ### Installation Python
 
