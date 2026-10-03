@@ -65,7 +65,7 @@ Als wirklich komplex hat sich die eventgesteuerte Anzeige des Druckvorgangs erwi
 
 Diese Information erhalten wir aber nicht über CUPS!
 
-Glaubt mir oder nicht - es war ein stundenlanger Ritt zusammen mit der KI den Datenfluss zwischen CUPS und dem Drucker zu analysieren, bis wir eine Lösung gefunden haben.
+Glaubt mir oder nicht - es war ein zweitägiger Ritt zusammen mit der KI den Datenfluss zwischen CUPS und dem Drucker zu analysieren, bis wir eine Lösung gefunden haben.
 
 Ihr müsst euch vorstellen, dass bei dem gesamten Aufbereitungsprozess mehrere Programme beteiligt sind, die Daten verarbeiten und weiterreichen. Innerhalb dieser Kette wird eine Rückmeldung des Druckers ("Seite fertig gedruckt") empfangen und verarbeitet. Aber wie kommen wir an diese Information heran?
 
