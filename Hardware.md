@@ -2,7 +2,7 @@
 
 Wenn ihr einen Pi ausschließlich als Druckerserver nutzt ist die Prozessorbelastung eigentlich nie so hoch, dass eine aktive Kühlung nötig ist. Ich hatte ein offenes Pi-Gehäuse rumliegen und habe den dazugehörigen Ventilator angeschlossen - weil ich ihn eben hatte und oben im Deckel kein Loch lassen wollte. Allerdings ist er nicht geschaltet und läuft durch. Aber er ist sehr genügsam und verbraucht nur minimal Strom. Wenn ihr einen Pi ab Generation 3 nehmt könnt ihr einen gesteuerten Ventilator einbauen - aber das ist eigentlich nicht nötig.
 
-Das Display wird an +/GND und die beiden I2C-Steckplätze des Pi angeschlossen. Das ist alles auf der Platine bezeichnet.
+Das Display wird an +/GND und die beiden I2C-Steckplätze des Pi angeschlossen. Das ist alles auf der Platine bezeichnet. Wenn ihr das System installiert habt müsst ihr in der Raspi-Config den I2C-Bus noch einschalten. Das war es dann aber auch schon.
 
 
 <img width="320" height="248" alt="Klein (IMG_6822)" src="https://github.com/user-attachments/assets/a9c8fe71-f601-42de-9b93-355f0670ae14" />
