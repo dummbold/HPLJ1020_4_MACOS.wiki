@@ -93,9 +93,9 @@ Das Listen-Statement kommentiert ihr mit # aus oder löscht es. Dann klappt es u
 
 <img width="512" height="194" alt="Bildschirmfoto 2026-10-03 um 20 21 08" src="https://github.com/user-attachments/assets/33e780b7-3d77-411e-90c7-e87eefd33a1b" />
 
-### Installation der eigenen Dateien
+### Installation der Python Dateien aus diesem Repo
 
-Dann spielt ihr _oled_system.py_ und _foo2zfs.py_ auf den Pi. Die KI sagt euch die Befehle und wählt die richtigen Verzeichnisse aus und wird euch auch Anweisungen geben, damit ihr die Schreibrechte erhaltet.
+Dann spielt ihr _oled_system.py_ und _foo2zfs.py_ auf den Pi. Die KI sagt euch die Befehle und wählt die richtigen Verzeichnisse aus und wird euch auch Anweisungen geben, damit ihr die Schreibrechte erhaltet. Bei mir ist das Verzeichnis home/pi/.
 
 ### Anpassen des Druckertreibers
 
@@ -111,7 +111,7 @@ Diese definieren die Weiterleitung an das Originalprogramm "_foomatic-rip_". Das
 
 ... also den Namen unseres "man-in-the-middle". Das war es schon! Den Rest macht dann unser foo2zfs Monitor.
 
-Diese Änderung macht ihr im Editor nano auf dem Pi. Hier könnt ihr zwar Text einfügen, aber ihr müsst den Cursor mit den Pfeiltasten bewegen. Mit Strg-o speichert ihr, mit Strg-x verlasst ihr den Editor! Ist halt alles 60iger Jahre Unix.
+Diese Änderung macht ihr im Editor _nano_ auf dem Pi. Hier könnt ihr zwar Text einfügen, aber ihr müsst den Cursor mit den Pfeiltasten bewegen. Mit Strg-o speichert ihr, mit Strg-x verlasst ihr den Editor! Ist halt alles 60iger Jahre Unix.
 
 
 ***
