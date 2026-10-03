@@ -37,5 +37,5 @@ Der HP LaserJet 1020 stammt aus dem Jahr 2005 und wird über USB direkt an einen
 
 (Bildnachweis: AZ-Delivery)
 
-- Eine KI! Im Verlauf das Projektes hat sich gezeigt, dass das ganze Thema wirklich "hardcore" Druckerspezialfachgebiet ist. Ich habe zwei volle Tage damit verbracht über mehrere Dialoge hinweg allein den Datenfluss zwischen Drucker und CUPS zu analysieren. Der ist nirgendwo so im Detail dokumentiert. Nach der Analyse fand die KI die Lösungen dann ganz schnell. Das war schon faszinierend! Ich spart euch die Arbeit und könnt einfach die fertigen Python-Skripte herunterladen und installieren ...
+- Eine KI! Im Verlauf das Projektes hat sich gezeigt, dass das ganze Thema wirklich "hardcore" Druckerspezialfachgebiet ist. Ich habe zwei volle Tage damit verbracht über mehrere Dialoge hinweg allein den Datenfluss zwischen Drucker und CUPS zu analysieren. Der ist nirgendwo so im Detail dokumentiert. Nach der Analyse fand die KI die Lösungen dann ganz schnell. Das war schon faszinierend! Ich spart euch die Arbeit und könnt einfach die fertigen Python-Skripte herunterladen und installieren. Aber ich werde mir auch erlauben euch ein bisschen zu erklären wie das Ganze funktioniert und zwar auch für diejenigen verständlich die nicht jeden Tag einen Druckerserver aufsetzen.
 
