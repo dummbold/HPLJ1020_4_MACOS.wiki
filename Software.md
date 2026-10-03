@@ -53,7 +53,7 @@ Ziel: Das Display soll drei Druckerzustände anzeigen
 
 Um das zu realisieren musste ein Python-Programm entwickelt werden. Es liegt hier im Repo und heißt _oled_status.py_. Dieses Programm müsst ihr auf den Pi übertragen und ihr müsst auch dafür einen Autostart einrichten, damit es genau wie CUPS nach einem Rechnerneustart gleich mit hochfährt.
 
-Ihr könnt auch mit einem Editor wie nano in das Programm hineinschauen und _z.B._ den Namen des Druckers ändern. Das Script ist nicht kompiliert!
+Ihr könnt auch mit einem Editor wie _nano_ in das Programm hineinschauen und z.B. den Namen des Druckers ändern. Das Script ist nicht kompiliert!
 
 Jetzt müssen wir in die technische Tiefe abtauchen 🤿 :
 
