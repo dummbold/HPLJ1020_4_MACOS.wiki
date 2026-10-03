@@ -31,13 +31,11 @@ Der HP LaserJet 1020 stammt aus dem Jahr 2005 und wird über USB direkt an einen
 
 (Bildnachweis: Wikipedia)
 
-- Mich hat immer geärgert, dass der LaserJet nur eine Leuchtdiode für ON hat - keinerlei weiteren Anzeigenelemente. So kam mir der Gedanke ein Display zu integrieren für Statusausgaben. Und dann stand mir das Glück zur Seite. In einem Überraschungspaket von AZ-Delivery fand sich ein kleines OLED-Display
+- Mich hat immer geärgert, dass der LaserJet nur eine Leuchtdiode für ON hat - keinerlei weiteren Anzeigenelemente. So kam mir der Gedanke ein Display zu integrieren für Statusausgaben. Und dann stand mir das Glück zur Seite. In einem Überraschungspaket von AZ-Delivery fand sich ein kleines OLED-Display. Das passte auch von der Bauform perfekt und wird von zwei von der KI genierierten Python Skripten angetrieben. Mehr dazu im Verlauf des Wikis.
 
 <img width="500" height="500" alt="091-zoll-oled-i2c-display-128-x-32-pixel-kompatibel-mit-arduino-und-raspberry-pi-454148_1600x" src="https://github.com/user-attachments/assets/efebbc26-bea2-4717-b584-4eb7b3f60e9d" />
 
 (Bildnachweis: AZ-Delivery)
-
-Das passte auch von der Bauform perfekt und wird von zwei von der KI genierierten Python Skripten angetrieben. Mehr dazu im Verlauf des Wikis.
 
 - Eine KI! Im Verlauf das Projektes hat sich gezeigt, dass das ganze Thema wirklich "hardcore" Druckerspezialfachgebiet ist. Ich habe zwei volle Tage damit verbracht über mehrere Dialoge hinweg allein den Datenfluss zwischen Drucker und CUPS zu analysieren. Der ist nirgendwo so im Detail dokumentiert. Nach der Analyse fand die KI die Lösungen dann ganz schnell. Das war schon faszinierend! Ich spart euch die Arbeit und könnt einfach die fertigen Python-Skripte herunterladen und installieren ...
 
