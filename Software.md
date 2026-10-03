@@ -4,19 +4,19 @@ Ich werde die Installation der Software hier nicht bis ins kleinste Detail besch
 
 ## Installation des Betriebssystems
 
-Der Raspberry Pi nutzt ein eigenes Linux. Ihr müsst zunächst den Raspberry Pi Imager auf eurem (Host-)Rechner installieren (von der Raspberry Homepage), die SD Karte am Rechner einstecken und dann den Pi und das System wählen und auf die Karte spielen. Bei meinem Pi 2 war es dieses:
+Der Raspberry Pi nutzt ein eigenes Linux. Ihr müsst zunächst den Raspberry Pi Imager von der Raspberry Homepage auf eurem (Host-)Rechner installieren, die SD Karte am Rechner einstecken und dann den Pi und das System wählen und auf die Karte spielen. Bei meinem Pi 2 war es dieses:
 
 <img width="684" height="484" alt="Bildschirmfoto 2026-10-03 um 17 38 15" src="https://github.com/user-attachments/assets/890caca7-871b-4634-b46f-c094666220df" />
 
 Das System ist bei jedem Modell anders, nur achtet darauf – wie schon geschrieben – dass ihr keinen Desktop installiert. Der ist unnötig.
 
-Ich bin KEIN Shell-Script-Freak sondern Mac-User. Obwohl ich es mal studiert habe ist mir die Shell ein Graus und im Jahr 2026 eigentlich völlig obsolet. Aber die ganze Installation die wir vornehmen läuft nur über die Shell und im Betrieb bringt uns der Desktop gar nichts! Sie kostet nur Speicherplatz auf der Karte. Also lasst sie weg.
+Ich bin KEIN Shell-Script-Freak sondern Mac-User. Obwohl ich es mal studiert habe ist mir die Shell ein Graus und im Jahr 2026 eigentlich völlig obsolet. Aber die ganze Installation die wir vornehmen läuft nur über die Shell und im Betrieb bringt uns der Desktop gar nichts! Er kostet nur Speicherplatz auf der Karte. Also lasst ihn weg.
 
-Wichtig: aktiviert SSH (nur mit Passwort), damit ihr über den Mac auf den Rechner zugreifen könnt.
+Wichtig: aktiviert SSH (nur mit Passwort) bei der Auswahl des Systems, damit ihr über Host auf den Pi zugreifen könnt. Ihr könnt auch gleich WLAN auswählen, wenn ihr den Pi ins WLAN einbinden wollt.
 
-Die Übertragung dauert ein paar Minuten - habt Geduld!
+Die Übertragung auf die Karte dauert ein paar Minuten - habt Geduld!
 
-Dann legt ihr die Karte in den Slot des Raspi und haucht ihm Leben ein.
+Dann legt ihr die Karte in den Slot des Raspi und haucht ihm vermittels eines Netzteils Leben ein.
 
 Der Router wird dann eine IP vergeben und ihr könnt euch im Terminal mit:
 
@@ -28,29 +28,15 @@ auf eurem Pi anmelden. Der Eingabeprompt ändert sich auf grün und zeigt jetzt 
 
 Lasst euch von der KI erklären was ihr tun müsst! Die gibt euch die kompletten Befehlszeilen aus für Systemupdate und Installation von CUPS.
 
-WICHTIG: Ihr könnt während der Installation die hplib installieren oder foo2zfs. Ersteres ist die offizielle Bibliothek von Hewlett-Packard, die Bibliothek mit dem Namen der sich liest als sei die Katze über die Tastatur gehuscht ist ein GitHub-Projekt. 
+WICHTIG: Ihr könnt während der Installation die _hplib_ installieren oder _foo2zfs_. Ersteres ist die offizielle Bibliothek von Hewlett-Packard, die Bibliothek mit dem Namen der sich liest als sei die Katze über die Tastatur gehuscht ist ein GitHub-Projekt. 
 
-_Ihr MÜSST ZWINGEND auf dem Raspberry foo2zfs installieren!_ 
+**Ihr MÜSST ZWINGEND auf dem Raspberry _foo2zfs_ installieren!**
 
-Der Raspi hat einen ARM-Prozessor und hplib ist nicht für ARM kompiliert. Da es kein freies Projekt ist wäre das eine Aufgabe von HP - haben sie aber nicht gemacht. Falls euch die KI nicht fragt was ihr installieren wollt macht sie darauf aufmerksam. (Diese Erkenntnis hat mich mehrere Stunden wertvolle Lebenszeit gekostet!)
+Der Raspi hat einen ARM-Prozessor und _hplib_ ist nicht für ARM kompiliert. Da es kein freies Projekt ist wäre das eine Aufgabe von HP - das haben sie aber nicht gemacht. Falls euch die KI nicht fragt was ihr installieren wollt macht sie darauf aufmerksam. (Diese Erkenntnis hat mich mehrere Stunden wertvolle Lebenszeit gekostet!)
 
 Denkt auch daran einen automatischen Start von CUPS einzurichten, damit beim Hochfahren CUPS sofort gestartet wird!
 
-Nach der Installation von CUPS könnt ihr auf dem Webbrowser eures lokalen Rechners über
 
-`{Pi-IP}:631`
-
-die Weboberfläche von CUPS erreichen. Die kann nicht viel, aber wenn der Drucker nicht gerade neben dem Computer steht kann sie hilfreich sein.
-
-Aber ACHTUNG: Ihr müsst dazu in der Datei /etc/cups/cupsd.conf folgendes stehen haben:
-
-`Port 631`
-
-`# Listen /run/cups/cups.sock`
-
-Das Listen-Statement kommentiert ihr mit # aus oder löscht es. Dann klappt es und ihr seht im Browser die Oberfläche:
-
-<img width="512" height="194" alt="Bildschirmfoto 2026-10-03 um 20 21 08" src="https://github.com/user-attachments/assets/33e780b7-3d77-411e-90c7-e87eefd33a1b" />
 
 
 ## Installation des Display-Treibers
@@ -65,14 +51,15 @@ Ziel: Das Display soll drei Druckerzustände anzeigen
 - DATA: CUPS erhält einen Druckjob und bereitet ihn auf. Das Display zeigt DATA und eine Animation.
 - PRINT: Der Druck beginnt. Das Display zeigt PRINT n/m (gedruckte Seiten/#Gesamt) sowie einen Verlaufsbalken.
 
-Um das zu realisieren muss ein Python-Programm entwickelt werden. Es liegt hier im Repo und heißt oled_status.py. Dieses Programm müsst ihr auf den Pi spielen und ihr müsst auch dafür einen Autostart einrichten, damit es genau wie CUPS nach einem Rechnerneustart gleich mit hochfährt.
+Um das zu realisieren musste ein Python-Programm entwickelt werden. Es liegt hier im Repo und heißt _oled_status.py_. Dieses Programm müsst ihr auf den Pi übertragen und ihr müsst auch dafür einen Autostart einrichten, damit es genau wie CUPS nach einem Rechnerneustart gleich mit hochfährt.
 
-Ihr könnt auch mit einem Editor wie nano in das Programm hineinschauen und z.B. den Namen des Druckers ändern. Es ist nicht kompiliert!
+Ihr könnt auch mit einem Editor wie nano in das Programm hineinschauen und _z.B._ den Namen des Druckers ändern. Das Script ist nicht kompiliert!
 
-Jetzt müssen wir in die technische Tiefe abtauchen:
+Jetzt müssen wir in die technische Tiefe abtauchen tauch 🤿 :
 
-Die Systemwerte die die IDLE-Laufschrift anzeigt holt sich unser Programm aus dem LINUX-System. Kein Problem!
-Die Informationen dass ein Druckjob bei CUPS gelandet ist und aufbereitet wird und auch das Senden der fertigen Seiten an den Drucker und die Seitenzahl liefert CUPS. Auch die können ohne Probleme von unserem Script abgefischt werden.
+Die Systemwerte die die IDLE-Laufschrift anzeigt (Temperatur etc.) holt sich unser Programm aus dem LINUX-System. Kein Problem!
+
+Die Informationen dass ein Druckjob bei CUPS gelandet ist und aufbereitet wird sowie den Beginn des Sendens der fertigen Seiten an den Drucker als auch die Seitenzahl liefert CUPS. Auch die können ohne Probleme von unserem Script abgefischt werden.
 
 Als wirklich komplex hat sich die eventgesteuerte Anzeige des Druckvorgangs erwiesen. Wir wollen ja im Display sehen wenn eine Seite fertig gedruckt ist und der Zähler der gedruckten Seiten soll nach oben zählen.
 
@@ -80,35 +67,47 @@ Diese Information erhalten wir aber nicht über CUPS!
 
 Glaubt mir oder nicht - es war ein stundenlanger Ritt zusammen mit der KI den Datenfluss zwischen CUPS und dem Drucker zu analysieren, bis wir eine Lösung gefunden haben.
 
-Ihr müsst euch vorstellen, dass bei dem gesamten Aufbereitungsprozess mehrere Programme beteiligt sind, die Daten verarbeiten und weiterreichen. Innerhalb dieser Kette – das haben wir schließlich herausgefunden – wird eine Rückmeldung des Druckers ("Seite fertig gedruckt") empfangen und verarbeitet. Aber wie kommen wir an diese Information?
+Ihr müsst euch vorstellen, dass bei dem gesamten Aufbereitungsprozess mehrere Programme beteiligt sind, die Daten verarbeiten und weiterreichen. Innerhalb dieser Kette wird eine Rückmeldung des Druckers ("Seite fertig gedruckt") empfangen und verarbeitet. Aber wie kommen wir an diese Information heran?
 
-Nun, wir nutzen quasi einen "man-in-the-middle". Wir haben ein Programm in die Kette gesetzt (foo2zfs_monitor.py) das die Daten holt und weiterleitet, aber auch die Information "Seite fertig gedruckt" kopiert und unserem Steuerprogramm zur Verfügung stellt. Also quasi ein Postbote, der eine bestimmte Information mitliest. Das sieht so aus:
+Die Lösung: wir nutzen quasi einen "man-in-the-middle". Wir haben ein Programm in die Kette gesetzt (_foo2zfs_monitor.py_) das die Daten holt und weiterleitet, aber auch die Information "Seite fertig gedruckt" kopiert und unserem Steuerprogramm zur Verfügung stellt. Also quasi ein Postbote, der eine bestimmte Information mitliest. Das sieht so aus:
 
 <img width="1372" height="223" alt="Bildschirmfoto 2026-10-03 um 18 13 33" src="https://github.com/user-attachments/assets/a41445cb-4307-4017-8100-425b96125554" />
 
-Um das zu erreichen müsst ihr dann noch den Druckertreiber umschreiben!
+Um das zu erreichen müsst ihr dem Druckertreiber klar machen, dass er die Daten an jemand anderes ausliefern soll ... unser _foo2zfs_monitor.py_!
 
 ### Installation Python
 
-Wichtig ist, dass ihr zunächst die Python-Umgebung auf dem Pi installiert
+Wichtig ist, dass ihr zunächst die Python-Umgebung auf dem Pi installiert.
+Nach der Installation von CUPS könnt ihr auf dem Webbrowser eures lokalen Rechners über
+
+    {Pi-IP}:631
+
+die Weboberfläche von CUPS erreichen. Die kann nicht viel, aber wenn der Drucker nicht gerade neben dem Computer steht kann sie hilfreich sein.
+
+Aber ACHTUNG: Ihr müsst dazu in der Datei /etc/cups/cupsd.conf folgendes stehen haben:
+
+    Port 631
+    # Listen /run/cups/cups.sock
+
+Das Listen-Statement kommentiert ihr mit # aus oder löscht es. Dann klappt es und ihr seht im Browser die Oberfläche:
+
+<img width="512" height="194" alt="Bildschirmfoto 2026-10-03 um 20 21 08" src="https://github.com/user-attachments/assets/33e780b7-3d77-411e-90c7-e87eefd33a1b" />
 
 ### Installation der eigenen Dateien
 
-Dann spielt ihr oled_system.py und foo2zfs.py auf den Pi. Die KI sagt euch die Befehle und wählt die richtigen Verzeichnisse aus und wird euch auch Anweisungen geben, damit ihr die Schreibrechte erhaltet.
+Dann spielt ihr oled_system.py und _foo2zfs.py_ auf den Pi. Die KI sagt euch die Befehle und wählt die richtigen Verzeichnisse aus und wird euch auch Anweisungen geben, damit ihr die Schreibrechte erhaltet.
 
 ### Anpassen des Druckertreibers
 
-Ziemlich am Anfang der .ppd für den Drucker (/etc/cups/ppd/HP_LaserJet_1020.ppd) findet ihr folgende Zeilen:
+Ziemlich am Anfang der .ppd für den Drucker (_/etc/cups/ppd/HP_LaserJet_1020.ppd_) findet ihr folgende Zeilen:
 
-`*cupsFilter: "application/vnd.cups-postscript 100 foomatic-rip"`
+    *cupsFilter: "application/vnd.cups-postscript 100 foomatic-rip"
+    *cupsFilter: "application/vnd.cups-pdf 0 foomatic-rip"
 
-`*cupsFilter: "application/vnd.cups-pdf 0 foomatic-rip"`
+Diese definieren die Weiterleitung an das Originalprogramm "_foomatic-rip_". Das ersetzt ihr durch ...
 
-Diese definieren die Weiterleitung an das Originalprogramm "foomatic-rip". Das ersetzt ihr durch ...
-
-`*cupsFilter: "application/vnd.cups-postscript 100 foo2zfs_monitor.py"`
-
-`*cupsFilter: "application/vnd.cups-pdf 0 foo2zfs_monitor.py"`
+    *cupsFilter: "application/vnd.cups-postscript 100 foo2zfs_monitor.py"
+    *cupsFilter: "application/vnd.cups-pdf 0 foo2zfs_monitor.py"
 
 ... also den Namen unseres "man-in-the-middle". Das war es schon! Den Rest macht dann unser foo2zfs Monitor.
 
