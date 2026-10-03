@@ -36,6 +36,23 @@ Der Raspi hat einen ARM-Prozessor und hplib ist nicht für ARM kompiliert. Da es
 
 Denkt auch daran einen automatischen Start von CUPS einzurichten, damit beim Hochfahren CUPS sofort gestartet wird!
 
+Nach der Installation von CUPS könnt ihr auf dem Webbrowser eures lokalen Rechners über
+
+`{Pi-IP}:631`
+
+die Weboberfläche von CUPS erreichen. Die kann nicht viel, aber wenn der Drucker nicht gerade neben dem Computer steht kann sie hilfreich sein.
+
+Aber ACHTUNG: Ihr müsst dazu in der Datei /etc/cups/cupsd.conf folgendes stehen haben:
+
+`Port 631`
+
+`# Listen /run/cups/cups.sock`
+
+Das Listen-Statement kommentiert ihr mit # aus oder löscht es. Dann klappt es und ihr seht im Browser die Oberfläche:
+
+<img width="512" height="194" alt="Bildschirmfoto 2026-10-03 um 20 21 08" src="https://github.com/user-attachments/assets/33e780b7-3d77-411e-90c7-e87eefd33a1b" />
+
+
 ## Installation des Display-Treibers
 
 Hier muss ich ein wenig in die Theorie gehen (sofern ich es selbst verstanden habe). Es ist hochkomplex und es hat viele Stunden gekostet es grundlegend zu verstehen. Falls ein Experte das hier liest und einen Fehler findet sagt es mir gerne, damit ich es präzisieren kann.
