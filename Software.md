@@ -111,7 +111,7 @@ Diese definieren die Weiterleitung an das Originalprogramm "_foomatic-rip_". Das
 
 ... also den Namen unseres "man-in-the-middle". Das war es schon! Den Rest macht dann unser foo2zfs Monitor.
 
-Diese Änderung macht ihr im Editor _nano_ auf dem Pi. Hier könnt ihr zwar Text einfügen, aber ihr müsst den Cursor mit den Pfeiltasten bewegen. Mit Strg-o speichert ihr, mit Strg-x verlasst ihr den Editor! Ist halt alles 60iger Jahre Unix.
+Diese Änderung macht ihr im Editor _nano_ auf dem Pi. Hier könnt ihr zwar Text mit copy&paste einfügen, aber mehr nicht. Ihr müsst den Cursor mit den Pfeiltasten bewegen. Mit Strg-o speichert ihr, mit Strg-x verlasst ihr den Editor! Ist halt alles 1960iger Jahre Unix.
 
 
 ***
