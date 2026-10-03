@@ -1,0 +1,25 @@
+# Welcome to the HPLJ1020_4_MACOS wiki!
+
+>🇺🇸🇬🇧🇫🇷🇪🇸🇮🇹🇪🇺🇺🇦🇦🇺🇫🇮🇨🇿🇧🇷🇨🇦🇰🇿🇨🇴🇲🇶🇳🇬🇸🇨🇪🇭🇺🇾🇺🇬🏳️🏴‍☠️
+>
+>_International users:_
+>
+>_This Text is intentionally written in german language. Please use your Browsers translation feature. A translation from german into other languages mainly generates better results then a translation from any language (especially english) into german due to the linguistic specifications of the languages. German is one of the most complex languages that can easily be auto-translated into less complex languages. Thanks for your compliance an let me know your experience._
+>
+---
+
+## Wer druckt heute noch auf so einem alten Ding?
+
+Ich! Und viele andere Menschen auch. Als mein Bruder mir vor ca. 10 Jahren den damals ausgemusterten Drucker schenkte wies er mich darauf hin, dass es Schwierigkeiten gibt ihn am Mac zu betreiben. Mehr wusste er auch nicht. Ich habe dann mal ein bisschen recherchiert und die Besonderheiten herausgefunden: der LJ 1020 wurde 2005 als reiner "Host-based" Drucker eingeführt. Er ist robust und langlebig, aber dumm wie Brot! Sprich: er kann die Druckdaten vom Rechner nicht selbst aufbereiten. Diese Aufbereitung übernimmt der Host-Rechner. Der schickt dann fertig aufbereitete Daten und der LJ 1020 druckt sie nur noch aus. Allerdings war dieses Modell nie für den Mac-Markt bestimmt. Auf verschlungenen Wegen fand ich schließlich eine gepachte Treiberversion für den LJ 1022 in der Version 1.6.1, mit der ich den Drucker viele Jahre lang am Mac betrieben habe. Und ich drucke tw. sehr viel.
+
+Der große Vorteil des Druckers: Die Kartuschen sind unschlagbar billig. Man bekommt sie heute tw. für 10-15€ - die komplette Kartusche mit Druckwerk! Der Drucker ist zwar nicht der schnellste, aber wirklich langlebig und unkompliziert.
+
+## Warum der HP LaserJet 1020 heute einen Druckerserver braucht
+
+Der HP LaserJet 1020 stammt aus dem Jahr 2005 und wird über USB direkt an einen Computer angeschlossen. Mit modernen macOS-Versionen wird die alte Treibertechnik jedoch nicht mehr unterstützt – der Drucker wird zwar noch erkannt, kann aber nicht mehr drucken. Statt den zuverlässigen Drucker deshalb ausmustern zu müssen, übernimmt nun ein kleiner Raspberry Pi mit CUPS die Verbindung: Der Mac druckt über das Netzwerk zum Raspberry Pi, und dieser kümmert sich um die Kommunikation mit dem 20 Jahre alten LaserJet 1020. So gewinnt man Netzwerkkompatibilität und nachhaltige Funktion über hoffentlich noch viele Jahre.
+
+## Was benötigt man für den CUPS Druckerserver
+
+- Ich habe einen Raspberry Pi genommen. Das Drucksystem CUPS kommt aus der Linux-Welt und ist hier am Besten aufgehoben. Es benötigt auch nicht viele Ressourcen, deshalb reicht ein (gebrauchter) Pi 1 oder 2 völlig aus. Laut KI soll es sogar auf einem Pi Zero gehen. Ich hatte mir einen gebrauchten Pi 2 mit 1GB Hauptspeicher über ebay geschossen - völlig ausreichend für dieses Projekt.
+- Mich hat immer geärgert
+
