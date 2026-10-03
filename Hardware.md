@@ -12,7 +12,7 @@ Ein bisschen Hirnschmalz hat mich die Befestigung des Displays gekostet, bis mir
 
 ## Speicherkarte
 
-Für unsere Zwecke reicht es aus, den Raspberry Pi über eine SD-Speicherkarte zu betreiben. Wenn ihr keinen Desktop installiert reichen 16GB in der Regel aus. Nur wenn ihr mehrere Druckjobs gleichzeitig laufen habt oder gar eine ganze Gruppe auf den Drucker zugreift könnt ihr auch 32GB nehmen. Achtet bei der Auswahl darauf eine Speicherkarte zu nehmen, die für beständiges Lesen und Schreiben ausgelegt ist. Das ist sehr wichtig, denn jeder Druckjob schreibt Daten auf die Karte und löscht sie wieder. Die Standard-Foto-SD-Karten verlieren sehr schnell an Qualität und damit Speicherkapazität. Die sind nicht für ständiges Lesen und Schreiben ausgelegt!
+Für unsere Zwecke reicht es aus, den Raspberry Pi über eine SD-Speicherkarte zu betreiben. Wenn ihr keinen Desktop installiert reichen 16GB in der Regel aus. Nur wenn ihr den Desktop installiert, mehrere Druckjobs gleichzeitig laufen habt oder gar eine ganze Gruppe auf den Drucker zugreift könnt ihr auch 32GB nehmen. Achtet bei der Auswahl darauf eine Speicherkarte zu nehmen, die für beständiges Lesen und Schreiben ausgelegt ist. Das ist sehr wichtig, denn jeder Druckjob schreibt Daten auf die Karte und löscht sie wieder. Die Standard-Foto-SD-Karten verlieren sehr schnell an Qualität und damit Speicherkapazität. Die sind nicht für ständiges Lesen und Schreiben ausgelegt!
 
 Ich kaufe für mein Raspis immer Original Raspberry-Karten. Die sind auch nicht viel teurer als Qualtitätskarten und da kann ich sicher sein, dass sie alle notwendigen Vorgaben erfüllen.
 
