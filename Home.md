@@ -12,7 +12,7 @@
 
 Ich! Und viele andere Menschen auch. Als mein Bruder mir vor ca. 10 Jahren den damals ausgemusterten Drucker schenkte wies er mich darauf hin, dass es Schwierigkeiten gibt ihn am Mac zu betreiben. Mehr wusste er auch nicht. Ich habe dann mal ein bisschen recherchiert und die Besonderheiten herausgefunden: der LJ 1020 wurde 2005 als reiner "Host-based" Drucker eingeführt. Er ist robust und langlebig, aber dumm wie Brot! Sprich: er kann die Druckdaten vom Rechner nicht selbst aufbereiten. Diese Aufbereitung übernimmt der Host-Rechner. Der schickt dann fertig aufbereitete Daten und der LJ 1020 druckt sie nur noch aus. Allerdings war dieses Modell nie für den Mac-Markt bestimmt. Auf verschlungenen Wegen fand ich schließlich eine gepachte Treiberversion für den LJ 1022 in der Version 1.6.1, mit der ich den Drucker viele Jahre lang am Mac betrieben habe. Und ich drucke tw. sehr viel.
 
-<img width="800" height="800" alt="hp-laserjet-1020" src="https://github.com/user-attachments/assets/579f3b94-044a-4472-ba13-ab709c6ac79e" />
+<img width="500" height="500" alt="hp-laserjet-1020" src="https://github.com/user-attachments/assets/579f3b94-044a-4472-ba13-ab709c6ac79e" />
 (Bildnachweis: Hewlett-Packard)
 
 
@@ -32,7 +32,7 @@ Der HP LaserJet 1020 stammt aus dem Jahr 2005 und wird über USB direkt an einen
 
 - Mich hat immer geärgert, dass der LaserJet nur eine Leuchtdiode für ON hat - keinerlei weiteren Anzeigenelemente. So kam mir der Gedanke ein Display zu integrieren für Statusausgaben. Und dann stand mir das Glück zur Seite. In einem Überraschungspaket von AZ-Delivery fand sich ein kleines OLED-Display
 
-[AZ001_A_4-5_DE_B079H2C7WH_162b9ef1-9634-4ee9-9ca8-b399eee76bde.pdf](https://github.com/user-attachments/files/33002721/AZ001_A_4-5_DE_B079H2C7WH_162b9ef1-9634-4ee9-9ca8-b399eee76bde.pdf)
+<img width="500" height="500" alt="091-zoll-oled-i2c-display-128-x-32-pixel-kompatibel-mit-arduino-und-raspberry-pi-454148_1600x" src="https://github.com/user-attachments/assets/efebbc26-bea2-4717-b584-4eb7b3f60e9d" />
 
 Das passte auch von der Bauform perfekt und wird von zwei von der KI genierierten Python Skripten angetrieben. Mehr dazu im Verlauf des Wikis.
 
