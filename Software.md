@@ -125,3 +125,5 @@ Schreibt gerne ob es geklappt hat.
 Viel Spaß!!!
 
 P.S.: ich habe noch keine Fehlerbehandlung mit Meldungen implementiert (z.B. Papier aus oder Stau) und auch die Animation von DATA ist noch nicht so toll. Wer eine Idee hat schreibt mir gerne – am Besten gleich mit Code.
+
+P.P.S.: Idee: ich könnte mit dem Script noch eine smarte Steckdose ansteuern, die den Drucker einschaltet wenn ein Druckjob kommt und ausschaltet wenn er vorbei ist. Das würde nochmal mächtig Strom sparen - vielleicht.
