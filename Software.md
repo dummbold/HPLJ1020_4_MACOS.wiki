@@ -55,7 +55,7 @@ Um das zu realisieren musste ein Python-Programm entwickelt werden. Es liegt hie
 
 Ihr könnt auch mit einem Editor wie nano in das Programm hineinschauen und _z.B._ den Namen des Druckers ändern. Das Script ist nicht kompiliert!
 
-Jetzt müssen wir in die technische Tiefe abtauchen tauch 🤿 :
+Jetzt müssen wir in die technische Tiefe abtauchen 🤿 :
 
 Die Systemwerte die die IDLE-Laufschrift anzeigt (Temperatur etc.) holt sich unser Programm aus dem LINUX-System. Kein Problem!
 
