@@ -89,8 +89,8 @@ Ziemlich am Anfang der .ppd für den Drucker (/etc/cups/ppd/HP_LaserJet_1020.ppd
 
 Diese definieren die Weiterleitung an das Originalprogramm "foomatic-rip". Das ersetzt ihr durch ...
 
-`*cupsFilter: "application/vnd.cups-postscript 100 foo2zfs_monitor.py"
-`
+`*cupsFilter: "application/vnd.cups-postscript 100 foo2zfs_monitor.py"`
+
 `*cupsFilter: "application/vnd.cups-pdf 0 foo2zfs_monitor.py"`
 
 ... also den Namen unseres "man-in-the-middle". Das war es schon! Den Rest macht dann unser foo2zfs Monitor.
