@@ -1,8 +1,8 @@
 
 ***
 
--> [Home](url)
+-> [Home](https://github.com/dummbold/HPLJ1020_4_MACOS/wiki/Home)
 
--> [Hardware](url)
+-> [Hardware](https://github.com/dummbold/HPLJ1020_4_MACOS/wiki/Hardware)
 
--> [Software](url)
+-> [Software](https://github.com/dummbold/HPLJ1020_4_MACOS/wiki/Software)
