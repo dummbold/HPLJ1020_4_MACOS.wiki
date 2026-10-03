@@ -67,7 +67,7 @@ Ihr müsst euch vorstellen, dass bei dem gesamten Aufbereitungsprozess mehrere P
 
 Nun, wir nutzen quasi einen "man-in-the-middle". Wir haben ein Programm in die Kette gesetzt (foo2zfs_monitor.py) das die Daten holt und weiterleitet, aber auch die Information "Seite fertig gedruckt" kopiert und unserem Steuerprogramm zur Verfügung stellt. also quasi ein Postbote, der eine bestimmte Information mitliest. Das sieht so aus:
 
-<img width="638" height="97" alt="diagram" src="https://github.com/user-attachments/assets/b6abb30d-49b4-41f6-8c81-1cdc19d959e7" />
+<img width="1372" height="223" alt="Bildschirmfoto 2026-10-03 um 18 13 33" src="https://github.com/user-attachments/assets/a41445cb-4307-4017-8100-425b96125554" />
 
 
 ### Installation Python
