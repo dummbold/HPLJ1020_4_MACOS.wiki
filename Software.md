@@ -65,11 +65,35 @@ Glaubt mir oder nicht - es war ein stundenlanger Ritt zusammen mit der KI den Da
 
 Ihr müsst euch vorstellen, dass bei dem gesamten Aufbereitungsprozess mehrere Programme beteiligt sind, die Daten verarbeiten und weiterreichen. Innerhalb dieser Kette – das haben wir schließlich herausgefunden – wird eine Rückmeldung des Druckers ("Seite fertig gedruckt") empfangen und verarbeitet. Aber wie kommen wir an diese Information?
 
-Nun, wir nutzen quasi einen "man-in-the-middle". Wir haben ein Programm in die Kette gesetzt (foo2zfs_monitor.py) das die Daten holt und weiterleitet, aber auch die Information "Seite fertig gedruckt" kopiert und unserem Steuerprogramm zur Verfügung stellt. also quasi ein Postbote, der eine bestimmte Information mitliest. Das sieht so aus:
+Nun, wir nutzen quasi einen "man-in-the-middle". Wir haben ein Programm in die Kette gesetzt (foo2zfs_monitor.py) das die Daten holt und weiterleitet, aber auch die Information "Seite fertig gedruckt" kopiert und unserem Steuerprogramm zur Verfügung stellt. Also quasi ein Postbote, der eine bestimmte Information mitliest. Das sieht so aus:
 
 <img width="1372" height="223" alt="Bildschirmfoto 2026-10-03 um 18 13 33" src="https://github.com/user-attachments/assets/a41445cb-4307-4017-8100-425b96125554" />
 
+Um das zu erreichen müsst ihr dann noch den Druckertreiber umschreiben!
 
 ### Installation Python
 
-### Installation der Treiber
+Wichtig ist, dass ihr zunächst die Python-Umgebung auf dem Pi installiert
+
+### Installation der eigenen Dateien
+
+Dann spielt ihr oled_system.py und foo2zfs.py auf den Pi. Die KI sagt euch die Befehle und wählt die richtigen Verzeichnisse aus und wird euch auch Anweisungen geben, damit ihr die Schreibrechte erhaltet.
+
+### Anpassen des Druckertreibers
+
+Ziemlich am Anfang der .ppd für den Drucker (/etc/cups/ppd/HP_LaserJet_1020.ppd) findet ihr folgende Zeilen:
+
+`*cupsFilter: "application/vnd.cups-postscript 100 foomatic-rip"`
+`*cupsFilter: "application/vnd.cups-pdf 0 foomatic-rip"`
+
+Diese definieren die Weiterleitung an das Originalprogramm "foomatic-rip". Das ersetzt ihr durch ...
+
+`*cupsFilter: "application/vnd.cups-postscript 100 foo2zfs_monitor.py"`
+`*cupsFilter: "application/vnd.cups-pdf 0 foo2zfs_monitor.py"`
+
+... also den Namen unseres "man-in-the-middle". Das war es schon! Den Rest macht dann unser foo2zfs Monitor.
+
+Diese Änderung macht ihr im Editor nano auf dem Pi. Hier könnt ihr zwar Text einfügen, aber ihr müsst den Cursor mit den Pfeiltasten bewegen. Mit Strg-o speichert ihr, mit Strg-x verlasst ihr den Editor! Ist halt alles 60iger Jahre Unix.
+
+Ihr könnt auch die KI einfach den Link zu diesem Repo geben und die liest das dann selbsständig aus.
+
