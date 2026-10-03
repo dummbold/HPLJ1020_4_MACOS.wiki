@@ -78,7 +78,7 @@ Um das zu erreichen müsst ihr dem Druckertreiber klar machen, dass er die Daten
 ### Installation Python
 
 Wichtig ist, dass ihr zunächst die Python-Umgebung auf dem Pi installiert.
-Nach der Installation von CUPS könnt ihr auf dem Webbrowser eures lokalen Rechners über
+Nach der Installation von CUPS könnt ihr auf dem Webbrowser eueres lokalen Rechners über
 
     {Pi-IP}:631
 
@@ -95,7 +95,7 @@ Das Listen-Statement kommentiert ihr mit # aus oder löscht es. Dann klappt es u
 
 ### Installation der eigenen Dateien
 
-Dann spielt ihr oled_system.py und _foo2zfs.py_ auf den Pi. Die KI sagt euch die Befehle und wählt die richtigen Verzeichnisse aus und wird euch auch Anweisungen geben, damit ihr die Schreibrechte erhaltet.
+Dann spielt ihr _oled_system.py_ und _foo2zfs.py_ auf den Pi. Die KI sagt euch die Befehle und wählt die richtigen Verzeichnisse aus und wird euch auch Anweisungen geben, damit ihr die Schreibrechte erhaltet.
 
 ### Anpassen des Druckertreibers
 
@@ -118,7 +118,10 @@ Diese Änderung macht ihr im Editor nano auf dem Pi. Hier könnt ihr zwar Text e
 
 ### Wie kommt ihr am einfachsten ans Ziel
 
-Nachdem ihr euch alles durchgelesen habt und immer noch willig seid den HP LaserJet 1020 weiter zu benutzen, dann gebt der KI einfach den Link zu diesem Repo und sagt ihr: "Bitte. Haben will!".
+Nachdem ihr euch alles durchgelesen habt und immer noch willig seid den HP LaserJet 1020 weiter zu benutzen, ihr aber nicht die Nerven besitzt noch einmal von vorne zu beginnen - dann gebt der KI einfach den Link zu diesem Repo und sagt ihr: "Bitte. Haben will!".
+
+Schreibt gerne ob es geklappt hat.
 
 Viel Spaß!!!
 
+P.S.: ich habe noch keine Fehlerbehandlung mit Meldungen implementiert (z.B. Papier aus oder Stau) und auch die Animation von DATA ist noch nicht so toll. Wer eine Idee hat schreibt mir gerne – am Besten gleich mit Code.
