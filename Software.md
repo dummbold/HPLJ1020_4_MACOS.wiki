@@ -4,7 +4,7 @@ Ich werde die Installation der Software hier nicht bis ins kleinste Detail besch
 
 ## Installation des Betriebssystems
 
-Der Raspberry Pi nutzt ein eigenes Linux. Ihr müsst zunächst den Raspberry Pi Imager installieren (von der Raspberry Homepage), die SD Karte einstecken und dann den Pi und das System wählen und auf die Karte spielen. Bei meinem Pi 2 war es dieses:
+Der Raspberry Pi nutzt ein eigenes Linux. Ihr müsst zunächst den Raspberry Pi Imager auf eurem (Host-)Rechner installieren (von der Raspberry Homepage), die SD Karte am Rechner einstecken und dann den Pi und das System wählen und auf die Karte spielen. Bei meinem Pi 2 war es dieses:
 
 <img width="684" height="484" alt="Bildschirmfoto 2026-10-03 um 17 38 15" src="https://github.com/user-attachments/assets/890caca7-871b-4634-b46f-c094666220df" />
 
@@ -13,6 +13,8 @@ Das System ist bei jedem Modell anders, nur achtet darauf – wie schon geschrie
 Ich bin KEIN Shell-Script-Freak sondern Mac-User. Obwohl ich es mal studiert habe ist mir die Shell ein Graus und im Jahr 2026 eigentlich völlig obsolet. Aber die ganze Installation die wir vornehmen läuft nur über die Shell und im Betrieb bringt uns der Desktop gar nichts! Sie kostet nur Speicherplatz auf der Karte. Also lasst sie weg.
 
 Wichtig: aktiviert SSH (nur mit Passwort), damit ihr über den Mac auf den Rechner zugreifen könnt.
+
+Die Übertragung dauert ein paar Minuten - habt Geduld!
 
 Dann legt ihr die Karte in den Slot des Raspi und haucht ihm Leben ein.
 
