@@ -10,7 +10,7 @@ Der Raspberry Pi nutzt ein eigenes Linux. Ihr müsst zunächst den Raspberry Pi 
 
 Das System ist bei jedem Modell anders, nur achtet darauf – wie schon geschrieben – dass ihr keinen Desktop installiert. Der ist unnötig.
 
-Ich bin KEIN Shell-Script-Freak sondern Mac-User. Obwohl ich es mal studiert habe ist mir die Shell ein Graus und im Jahr 2026 eigentlich völlig obsolet. Aber die ganze Installation die wir vornehmen läuft nur über die Shell und im Betrieb bringt uns die Shell gar nichts! Sie kostet nur Speicherplatz auf der Karte. Also lasst sie weg.
+Ich bin KEIN Shell-Script-Freak sondern Mac-User. Obwohl ich es mal studiert habe ist mir die Shell ein Graus und im Jahr 2026 eigentlich völlig obsolet. Aber die ganze Installation die wir vornehmen läuft nur über die Shell und im Betrieb bringt uns der Desktop gar nichts! Sie kostet nur Speicherplatz auf der Karte. Also lasst sie weg.
 
 Wichtig: aktiviert SSH (nur mit Passwort), damit ihr über den Mac auf den Rechner zugreifen könnt.
 
