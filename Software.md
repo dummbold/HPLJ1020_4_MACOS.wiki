@@ -97,5 +97,12 @@ Diese definieren die Weiterleitung an das Originalprogramm "foomatic-rip". Das e
 
 Diese Änderung macht ihr im Editor nano auf dem Pi. Hier könnt ihr zwar Text einfügen, aber ihr müsst den Cursor mit den Pfeiltasten bewegen. Mit Strg-o speichert ihr, mit Strg-x verlasst ihr den Editor! Ist halt alles 60iger Jahre Unix.
 
-Ihr könnt auch die KI einfach den Link zu diesem Repo geben und die liest das dann selbsständig aus.
+
+***
+
+### Wie kommt ihr am einfachsten ans Ziel
+
+Nachdem ihr euch alles durchgelesen habt und immer noch willig seid den HP LaserJet 1020 weiter zu benutzen, dann gebt der KI einfach den Link zu diesem Repo und sagt ihr: "Bitte. Haben will!".
+
+Viel Spaß!!!
 
