@@ -89,7 +89,7 @@ Aber ACHTUNG: Ihr müsst dazu in der Datei /etc/cups/cupsd.conf folgendes stehen
     Port 631
     # Listen /run/cups/cups.sock
 
-Das Listen-Statement kommentiert ihr mit # aus oder löscht es. Dann klappt es und ihr seht im Browser die Oberfläche:
+Das "Listen"-Statement kommentiert ihr mit # aus oder löscht es. Nun könnt ihr die Website von CUPS von jedem Rechner in eurem Netzwerk aufrufen:
 
 <img width="512" height="194" alt="Bildschirmfoto 2026-10-03 um 20 21 08" src="https://github.com/user-attachments/assets/33e780b7-3d77-411e-90c7-e87eefd33a1b" />
 
