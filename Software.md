@@ -20,7 +20,7 @@ Dann legt ihr die Karte in den Slot des Raspi und haucht ihm Leben ein.
 
 Der Router wird dann eine IP vergeben und ihr könnt euch im Terminal mit:
 
-`ssh username@{IP}`
+    ssh username@{IP}
 
 auf eurem Pi anmelden. Der Eingabeprompt ändert sich auf grün und zeigt jetzt nicht mehr den Namen eures Rechners, sondern den eures Pi. Ihr seid drin. Alles weitere passiert hier.
 
