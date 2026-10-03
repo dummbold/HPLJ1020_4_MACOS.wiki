@@ -1,4 +1,4 @@
-# Welcome to the HPLJ1020_4_MACOS wiki!
+# Welcome to the HPLJ1020_4_MACOS Wiki!
 
 >🇺🇸🇬🇧🇫🇷🇪🇸🇮🇹🇪🇺🇺🇦🇦🇺🇫🇮🇨🇿🇧🇷🇨🇦🇰🇿🇨🇴🇲🇶🇳🇬🇸🇨🇪🇭🇺🇾🇺🇬🏳️🏴‍☠️
 >
