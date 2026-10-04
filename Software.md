@@ -95,7 +95,7 @@ Das zweite Statement kommentiert ihr mit # aus oder löscht es. Nun könnt ihr d
 
 ### Installation der Python Dateien aus diesem Repo
 
-Dann übertragt ihr _oled_system.py_ und _foo2zfs.py_ auf den Pi. Die KI sagt euch die Befehle und wählt die richtigen Verzeichnisse aus und sie wird euch auch Anweisungen geben, damit ihr die Schreibrechte erhaltet. Auf meinem System ist das Verzeichnis home/pi/.
+Dann übertragt ihr _oled_sstatus.py_ und _foo2zfs_monitor.py_ auf den Pi. Die KI sagt euch die Befehle und wählt die richtigen Verzeichnisse aus und sie wird euch auch Anweisungen geben, damit ihr die Schreibrechte erhaltet. Auf meinem System ist das Verzeichnis home/pi/.
 
 ### Anpassen des Druckertreibers
 
