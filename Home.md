@@ -25,7 +25,7 @@ Der HP LaserJet 1020 stammt aus dem Jahr 2005 und wird über USB direkt an einen
 
 ## Was benötigt man für den CUPS Druckerserver
 
-- Ich habe einen Raspberry Pi genommen. Das Drucksystem CUPS kommt aus der Linux-Welt und ist hier am Besten aufgehoben. Es benötigt auch nicht viele Ressourcen, deshalb reicht ein (gebrauchter) Pi 1 oder 2 völlig aus. Laut KI soll es sogar auf einem Pi Zero gehen. Ich hatte mir einen gebrauchten Pi 2 mit 1GB Hauptspeicher über ebay geschossen - völlig ausreichend für dieses Projekt.
+- Ich habe einen Raspberry Pi genommen. Das Drucksystem CUPS kommt aus der Linux-Welt und ist hier am Besten aufgehoben. Es benötigt auch nicht viele Ressourcen, deshalb reicht ein (gebrauchter) Pi 1 oder 2 völlig aus. Laut KI soll es sogar auf einem Pi Zero gehen. Ich hatte mir für ein paar Euro einen gebrauchten Pi 2 mit 1GB Hauptspeicher über ebay geschossen - völlig ausreichend für dieses Projekt.
 
 <img width="500" height="334" alt="Raspberry_Pi_2_Model_B_v1 1_top_new_(bg_cut_out)" src="https://github.com/user-attachments/assets/1a30d7af-972f-4895-bae0-3d5260ff1164" />
 
