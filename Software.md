@@ -34,7 +34,7 @@ Ihr könnt während der Installation die _hplib_ installieren oder _foo2zfs_. Er
 
 ➡︎ **Ihr MÜSST ZWINGEND auf dem Raspberry _foo2zfs_ installieren!**
 
-Der Raspi hat einen ARM-Prozessor und _hplib_ ist nicht für ARM kompiliert. Da es kein freies Projekt ist wäre das eine Aufgabe von HP - das haben sie aber nicht gemacht. Falls euch die KI nicht fragt was ihr installieren wollt macht sie darauf aufmerksam. (Diese Erkenntnis hat mich mehrere Stunden wertvolle Lebenszeit gekostet!)
+Der Raspi hat einen ARM-Prozessor und _hplib_ ist nicht für ARM kompiliert. Da es kein freies Projekt ist wäre das eine Aufgabe von HP - das haben sie aber nicht gemacht. Falls euch die KI nicht fragt was ihr installieren wollt macht sie darauf aufmerksam. Diese Erkenntnis hat mich mehrere Stunden wertvolle Lebenszeit gekostet! Irgendwann meinte die KI dann so: Einige Komponenten von hplib sind nicht für ARM kompiliert. Wir sollten doch besser foo2zfs installieren ... 🤬🤯
 
 Denkt auch daran einen automatischen Start von CUPS einzurichten, damit beim Hochfahren CUPS sofort gestartet wird!
 
@@ -130,7 +130,7 @@ Damit der Drucker AirPrint kann müsst ihr nichts installieren. Ihr müsst den D
 
 Bei mir war es nur ein Häkchen gleich auf der Seite "Verwaltung". Dann lief es. Aber besser ihr checkt die anderen Dinge auch noch.
 
-<img width="1037" height="620" alt="Bildschirmfoto 2026-10-05 um 21 05 02" src="https://github.com/user-attachments/assets/b70e82ed-8235-4c96-bab5-67a00fdcb926" />
+<img width="518" height="310" alt="Bildschirmfoto 2026-10-05 um 21 05 02" src="https://github.com/user-attachments/assets/b70e82ed-8235-4c96-bab5-67a00fdcb926" />
 
 
 ***
