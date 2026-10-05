@@ -12,7 +12,7 @@ Das System ist bei jedem Modell anders, nur achtet darauf – wie schon geschrie
 
 Ich bin KEIN Shell-Script-Freak sondern Mac-User. Obwohl ich es mal studiert habe ist mir die Shell ein Graus und im Jahr 2026 eigentlich völlig obsolet. Aber die ganze Installation die wir vornehmen läuft nur über die Shell und im Betrieb bringt uns der Desktop gar nichts! Er kostet nur Speicherplatz auf der Karte. Also lasst ihn weg.
 
-Wichtig: aktiviert SSH (nur mit Passwort) bei der Auswahl des Systems, damit ihr über jeden Rechner im Netzwerk auf den Pi zugreifen könnt. Ihr könnt auch gleich das WLAN eintragen, wenn ihr den Pi ins WLAN einbinden wollt.
+Wichtig: aktiviert SSH (nur mit Passwort) bei der Auswahl des Systems, damit ihr über jeden Rechner im Netzwerk auf den Pi zugreifen könnt. Ihr könnt auch gleich das WLAN eintragen, wenn ihr einen WLAN-fähigen Pi nutzt (P3 und höher oder Zero) und diesen über WLAN betreiben wollt.
 
 Die Übertragung auf die Karte dauert ein paar Minuten - habt Geduld!
 
