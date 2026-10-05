@@ -124,6 +124,14 @@ Diese definieren die Weiterleitung an das Originalprogramm "_foomatic-rip_". Das
 
 Diese Änderung macht ihr im Editor _nano_ auf dem Pi. Hier könnt ihr zwar Text mit copy&paste einfügen, aber mehr nicht. Ihr müsst den Cursor mit den Pfeiltasten bewegen. Mit Strg-o speichert ihr, mit Strg-x verlasst ihr den Editor! Ist halt alles 1960iger Jahre Unix.
 
+### AirPrint
+
+Damit der Drucker AirPrint kann müsst ihr nichts installieren. Ihr müsst den Drucker über die CUPS Website im Netzwerk freigeben und schauen ob der Avahi-Daemon läuft. Das ist alles. 
+
+Bei mir war es nur ein Häkchen gleich auf der Seite "Verwaltung". Dann lief es. Aber besser ihr checkt die anderen Dinge auch noch.
+
+<img width="1037" height="620" alt="Bildschirmfoto 2026-10-05 um 21 05 02" src="https://github.com/user-attachments/assets/b70e82ed-8235-4c96-bab5-67a00fdcb926" />
+
 
 ***
 
