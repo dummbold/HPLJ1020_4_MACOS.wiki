@@ -32,7 +32,7 @@ _**WICHTIG 1:**_
 
 Ihr könnt während der Installation die _hplib_ installieren oder _foo2zfs_. Ersteres ist die offizielle Bibliothek von Hewlett-Packard, die Bibliothek mit dem Namen der sich liest als sei die Katze über die Tastatur gehuscht ist ein GitHub-Projekt. 
 
-**Ihr MÜSST ZWINGEND auf dem Raspberry _foo2zfs_ installieren!**
+➡︎ **Ihr MÜSST ZWINGEND auf dem Raspberry _foo2zfs_ installieren!**
 
 Der Raspi hat einen ARM-Prozessor und _hplib_ ist nicht für ARM kompiliert. Da es kein freies Projekt ist wäre das eine Aufgabe von HP - das haben sie aber nicht gemacht. Falls euch die KI nicht fragt was ihr installieren wollt macht sie darauf aufmerksam. (Diese Erkenntnis hat mich mehrere Stunden wertvolle Lebenszeit gekostet!)
 
