@@ -28,7 +28,9 @@ auf eurem Pi anmelden. Der Eingabeprompt ändert sich auf grün und zeigt jetzt 
 
 Lasst euch von der KI erklären was ihr tun müsst! Die gibt euch die kompletten Befehlszeilen aus für Systemupdate und Installation von CUPS.
 
-WICHTIG: Ihr könnt während der Installation die _hplib_ installieren oder _foo2zfs_. Ersteres ist die offizielle Bibliothek von Hewlett-Packard, die Bibliothek mit dem Namen der sich liest als sei die Katze über die Tastatur gehuscht ist ein GitHub-Projekt. 
+**WICHTIG 1: **
+
+Ihr könnt während der Installation die _hplib_ installieren oder _foo2zfs_. Ersteres ist die offizielle Bibliothek von Hewlett-Packard, die Bibliothek mit dem Namen der sich liest als sei die Katze über die Tastatur gehuscht ist ein GitHub-Projekt. 
 
 **Ihr MÜSST ZWINGEND auf dem Raspberry _foo2zfs_ installieren!**
 
@@ -36,7 +38,7 @@ Der Raspi hat einen ARM-Prozessor und _hplib_ ist nicht für ARM kompiliert. Da 
 
 Denkt auch daran einen automatischen Start von CUPS einzurichten, damit beim Hochfahren CUPS sofort gestartet wird!
 
-**WICHTIG:**
+**WICHTIG 2:**
 
 Bei jedem Ausschalten verliert der Drucker seine Firmware, die im RAM gespeichert ist. Sobald er wieder Strom bekommt und CUPS ihn erkennt wird sie neu auf den Drucker hochgeladen. Dazu muss diese Firmware aber in CUPS zur Verfügung stehen - sprich: ihr müsst sie aus dem Internet laden und in CUPS speichern. Da die Verzeichnisstrukturen bei euch vielleicht anders sind als bei mir gebe ich euch hier einen Link von dem wir die Firmware bezogen haben:
 
