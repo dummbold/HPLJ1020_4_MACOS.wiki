@@ -68,23 +68,23 @@ Ihr könnt auch mit einem Editor wie _nano_ in das Programm hineinschauen und z.
 
 Jetzt müssen wir in die technische Tiefe abtauchen 🤿 :
 
-Die Systemwerte die die IDLE-Laufschrift anzeigt (Temperatur etc.) holt sich unser Programm aus dem LINUX-System. Kein Problem!
+→ Die Systemwerte die die IDLE-Laufschrift anzeigt (Temperatur etc.) holt sich unser Programm aus dem LINUX-System. Kein Problem!
 
-Die Informationen dass ein Druckjob bei CUPS gelandet ist und aufbereitet wird sowie den Beginn des Sendens der fertigen Seiten an den Drucker als auch die Seitenzahl liefert CUPS. Auch die können ohne Probleme von unserem Script abgefischt werden.
+→ Die Informationen dass ein Druckjob bei CUPS gelandet ist, aufbereitet wird, das Senden der fertigen Seiten an den Drucker beginnt und auch die Gesamtseitenzahl liefert CUPS. Auch die können ohne Probleme von unserem Script abgefischt werden.
 
-Als wirklich komplex hat sich die eventgesteuerte Anzeige des Druckvorgangs erwiesen. Wir wollen ja im Display sehen wenn eine Seite fertig gedruckt ist und der Zähler der gedruckten Seiten soll nach oben zählen.
+→ Als wirklich komplex hat sich die eventgesteuerte Anzeige des Druckvorgangs erwiesen. Wir wollen ja im Display sehen wenn eine Seite fertig gedruckt ist und der Zähler der gedruckten Seiten soll nach oben zählen.
 
-Diese Information erhalten wir aber nicht über CUPS!
+Diese Information erhalten wir aber nicht einfach so über CUPS!
 
 Glaubt mir oder nicht - es war ein zweitägiger Ritt zusammen mit der KI den Datenfluss zwischen CUPS und dem Drucker zu analysieren, bis wir eine Lösung gefunden haben.
 
 Ihr müsst euch vorstellen, dass bei dem gesamten Aufbereitungsprozess mehrere Programme beteiligt sind, die Daten verarbeiten und weiterreichen. Innerhalb dieser Kette wird eine Rückmeldung des Druckers ("Seite fertig") empfangen und verarbeitet. Aber wie kommen wir an diese Information heran?
 
-Die Lösung: wir nutzen quasi einen "man-in-the-middle". Wir haben ein Programm in die Kette gesetzt (_foo2zfs_monitor.py_) das die Daten holt und weiterleitet, aber auch die Information "Seite fertig" kopiert und unserem Steuerprogramm zur Verfügung stellt. Also quasi ein Postbote, der eine bestimmte Information mitliest. Das sieht so aus:
+Die Lösung: wir nutzen quasi einen "man-in-the-middle". Wir haben ein Programm in die Kette gesetzt (_foo2zfs_monitor.py_) das die Daten holt und weiterleitet, aber auch die Information "Seite fertig" extrahiert und unserem Steuerprogramm zur Verfügung stellt. Also quasi ein Postbote, der eine bestimmte Information mitliest. Das sieht grafisch dargestellt so aus:
 
 <img width="1372" height="223" alt="Bildschirmfoto 2026-10-03 um 18 13 33" src="https://github.com/user-attachments/assets/a41445cb-4307-4017-8100-425b96125554" />
 
-Um das zu erreichen müsst ihr dem Druckertreiber klar machen, dass er die Daten an jemand anderes ausliefern soll ... unser _foo2zfs_monitor.py_!
+Um das zu erreichen müsst ihr dem Druckertreiber klar machen, dass er die Daten an jemand anderen ausliefern soll ... unser Beobachtungsprogramm _foo2zfs_monitor.py_!
 
 ### Installation Python
 
