@@ -46,9 +46,9 @@ Bei jedem Ausschalten verliert der Drucker seine Firmware, die im RAM gespeicher
 
 Es kann natürlich sein, dass dieser Link irgendwann veraltet ist und nicht mehr funktioniert. Aus Copyrightgründen darf ich diese Datei hier nicht zur Verfügung stellen! Sollte der Link nicht mehr funktionieren müsst ihr sie in den tiefen des Netzes suchen.
 
-Die Archivdatei entpackt sich zu einer siphp1020.dl - das ist die Firmwaredatei. Auf meinem System liegt sie im Verzeichnis:
+Die Archivdatei entpackt sich zu einer _siphp1020.dl_ - das ist die Firmwaredatei. Auf meinem System liegt sie im Verzeichnis:
 
-   /lib/firmware/hp/
+    /lib/firmware/hp/
 
 
 ## Installation des Display-Treibers
