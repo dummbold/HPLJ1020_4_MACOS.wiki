@@ -78,9 +78,9 @@ Diese Information erhalten wir aber nicht über CUPS!
 
 Glaubt mir oder nicht - es war ein zweitägiger Ritt zusammen mit der KI den Datenfluss zwischen CUPS und dem Drucker zu analysieren, bis wir eine Lösung gefunden haben.
 
-Ihr müsst euch vorstellen, dass bei dem gesamten Aufbereitungsprozess mehrere Programme beteiligt sind, die Daten verarbeiten und weiterreichen. Innerhalb dieser Kette wird eine Rückmeldung des Druckers ("Seite fertig gedruckt") empfangen und verarbeitet. Aber wie kommen wir an diese Information heran?
+Ihr müsst euch vorstellen, dass bei dem gesamten Aufbereitungsprozess mehrere Programme beteiligt sind, die Daten verarbeiten und weiterreichen. Innerhalb dieser Kette wird eine Rückmeldung des Druckers ("Seite fertig") empfangen und verarbeitet. Aber wie kommen wir an diese Information heran?
 
-Die Lösung: wir nutzen quasi einen "man-in-the-middle". Wir haben ein Programm in die Kette gesetzt (_foo2zfs_monitor.py_) das die Daten holt und weiterleitet, aber auch die Information "Seite fertig gedruckt" kopiert und unserem Steuerprogramm zur Verfügung stellt. Also quasi ein Postbote, der eine bestimmte Information mitliest. Das sieht so aus:
+Die Lösung: wir nutzen quasi einen "man-in-the-middle". Wir haben ein Programm in die Kette gesetzt (_foo2zfs_monitor.py_) das die Daten holt und weiterleitet, aber auch die Information "Seite fertig" kopiert und unserem Steuerprogramm zur Verfügung stellt. Also quasi ein Postbote, der eine bestimmte Information mitliest. Das sieht so aus:
 
 <img width="1372" height="223" alt="Bildschirmfoto 2026-10-03 um 18 13 33" src="https://github.com/user-attachments/assets/a41445cb-4307-4017-8100-425b96125554" />
 
