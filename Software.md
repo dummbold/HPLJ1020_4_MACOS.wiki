@@ -143,6 +143,10 @@ Schreibt gerne ob es geklappt hat.
 
 Viel Spaß!!!
 
+
+***
+
+
 Ideen:
  
 - ich habe noch keine Fehlerbehandlung mit Meldungen implementiert (z.B. Papier aus oder Stau)
