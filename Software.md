@@ -44,12 +44,11 @@ Bei jedem Ausschalten verliert der Drucker seine Firmware, die im RAM gespeicher
 
     https://www.quirinux.org/printers/sihp1020.tar.gz
 
-Es kann natürlich sein, dass dieser Link irgendwann veraltet ist und nicht mehr funktioniert. Aus Copyrightgründen darf ich diese Datei hier nicht zur Verfügung stellen! Sollte der Link nicht mehr funktionieren müsst ihr sie in den tiefen des Netzes suchen.
+Es kann natürlich sein, dass dieser Link irgendwann veraltet ist und nicht mehr funktioniert. Aus Copyrightgründen darf ich diese Datei hier nicht zur Verfügung stellen! Sollte der Link nicht mehr funktionieren müsst ihr sie in den Untiefen des Netzes suchen.
 
 Die Archivdatei entpackt sich zu einer _siphp1020.dl_ - das ist die Firmwaredatei. Auf meinem System liegt sie im Verzeichnis:
 
     /lib/firmware/hp/
-
 
 ## Installation des Display-Treibers
 
@@ -136,6 +135,8 @@ Schreibt gerne ob es geklappt hat.
 
 Viel Spaß!!!
 
-P.S.: ich habe noch keine Fehlerbehandlung mit Meldungen implementiert (z.B. Papier aus oder Stau) und auch die Animation von DATA ist noch nicht so toll. Wer eine Idee hat schreibt mir gerne – am Besten gleich mit Code.
-
-P.P.S.: Idee: ich könnte mit dem Script noch eine smarte Steckdose ansteuern, die den Drucker einschaltet wenn ein Druckjob kommt und ausschaltet wenn er vorbei ist. Das würde nochmal mächtig Strom sparen - vielleicht. Hat jemand mal den Standby-Stromverbrauch gemessen?
+Ideen:
+ 
+- ich habe noch keine Fehlerbehandlung mit Meldungen implementiert (z.B. Papier aus oder Stau)
+- die Animation von DATA ist noch nicht so toll.
+- ich hatte zudem die Idee, über CUPS eine smarte Steckdose anzusteuern, die den Drucker physikalisch einschaltet wenn ein Druckjob kommt und ausschaltet wenn er vorbei ist. Das wäre prinzipiell möglich, würde ein paar Watt StandBy-Strom sparen und hätte sich nach rund einem Jahr amortisiert (bei einer billigen smarten Tuja Steckdose nach DIY-Umbau auf Tasmota). Aber davon habe ich Abstand genommen, weil nach jedem Neustart die Firmware wieder aufgespielt werden muss. Man hätte dadurch vor jedem Druckjob eine Latenz von zusätzlichen 30 Sekunden bis der Job loslegt. Da sowohl der Pi als auch der Drucker eh schon recht gemächlich zu Werke gehen erschien mir das als zu lang.
