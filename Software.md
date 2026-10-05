@@ -36,7 +36,17 @@ Der Raspi hat einen ARM-Prozessor und _hplib_ ist nicht für ARM kompiliert. Da 
 
 Denkt auch daran einen automatischen Start von CUPS einzurichten, damit beim Hochfahren CUPS sofort gestartet wird!
 
+**WICHTIG:**
 
+Bei jedem Ausschalten verliert der Drucker seine Firmware, die im RAM gespeichert ist. Sobald er wieder Strom bekommt und CUPS ihn erkennt wird sie neu auf den Drucker hochgeladen. Dazu muss diese Firmware aber in CUPS zur Verfügung stehen - sprich: ihr müsst sie aus dem Internet laden und in CUPS speichern. Da die Verzeichnisstrukturen bei euch vielleicht anders sind als bei mir gebe ich euch hier einen Link von dem wir die Firmware bezogen haben:
+
+    https://www.quirinux.org/printers/sihp1020.tar.gz
+
+Es kann natürlich sein, dass dieser Link irgendwann veraltet ist und nicht mehr funktioniert. Aus Copyrightgründen darf ich diese Datei hier nicht zur Verfügung stellen! Sollte der Link nicht mehr funktionieren müsst ihr sie in den tiefen des Netzes suchen.
+
+Die Archivdatei entpackt sich zu einer siphp1020.dl - das ist die Firmwaredatei. Auf meinem System liegt sie im Verzeichnis:
+
+   /lib/firmware/hp/
 
 
 ## Installation des Display-Treibers
