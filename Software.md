@@ -124,6 +124,20 @@ Diese definieren die Weiterleitung an das Originalprogramm "_foomatic-rip_". Das
 
 Diese Änderung macht ihr im Editor _nano_ auf dem Pi. Hier könnt ihr zwar Text mit copy&paste einfügen, aber mehr nicht. Ihr müsst den Cursor mit den Pfeiltasten bewegen. Mit Strg-o speichert ihr, mit Strg-x verlasst ihr den Editor! Ist halt alles 1960iger Jahre Unix.
 
+## OPTIONAL: PDF-Aufbereitung langsam oder bricht ab
+
+Wenn CUPS bei PDF-Druckaufträgen im Druckertreiber auf _pdftops-renderer_ hinweist, muss nicht automatisch etwas nachinstalliert werden. Die Meldung empfiehlt einen anderen PDF→PostScript-Renderer, z.B. Ghostscript. Bei Schwarzweiß-/Graustufenaufträgen kann die Meldung damit zusammenhängen, dass Poppler die Umwandlung nicht unterstützt.
+
+Zunächst muss geprüft werden, ob Ghostscript vorhanden ist:
+
+    command -v gs
+
+Wenn ein Pfad ausgegeben wird, für die Druckerwarteschlange Ghostscript auswählen:
+
+    sudo lpadmin -p HP_LaserJet_1020 -o pdftops-renderer-default=gs
+
+(Falls die Warteschlange anders heißt, HP_LaserJet_1020 durch euren Warteschlangennamen ersetzen. Bei mir hat diese Einstellung. Eine zuvor nicht druckbare PDF-Seite wurde danach problemlos gedruckt ohne Abbruch nach einer Stunde warten.
+
 ### AirPrint
 
 Damit der Drucker AirPrint kann müsst ihr nichts installieren. Ihr müsst den Drucker über die CUPS Website im Netzwerk freigeben und schauen ob der Avahi-Daemon läuft. Das ist alles. 
