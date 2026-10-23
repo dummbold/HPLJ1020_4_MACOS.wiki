@@ -34,7 +34,7 @@ Ihr könnt während der Installation die _hplib_ installieren oder _foo2zfs_. Er
 
 ➡︎ **Ihr MÜSST ZWINGEND auf dem Raspberry _foo2zfs_ installieren!**
 
-Der Raspi hat einen ARM-Prozessor und _hplib_ ist nicht für ARM kompiliert. Da es kein freies Projekt ist wäre das eine Aufgabe von HP - das haben sie aber nicht gemacht. Falls euch die KI nicht fragt was ihr installieren wollt macht sie darauf aufmerksam. Diese Erkenntnis hat mich mehrere Stunden wertvolle Lebenszeit gekostet! Irgendwann meinte die KI dann so: Einige Komponenten von hplib sind nicht für ARM kompiliert. Wir sollten doch besser foo2zfs installieren ... 🤬🤯
+Der Raspi hat einen ARM-Prozessor und _hplib_ ist nicht für ARM kompiliert. Da es kein freies Projekt ist wäre das eine Aufgabe von HP - das haben sie aber nicht gemacht. Falls euch die KI nicht fragt was ihr installieren wollt macht sie darauf aufmerksam. Diese Erkenntnis hat mich mehrere Stunden wertvolle Lebenszeit gekostet! Irgendwann meinte die KI dann so: _"Einige Komponenten von hplib sind nicht für ARM kompiliert. Wir sollten doch besser foo2zfs installieren ..."_ 🤬🤯
 
 Denkt auch daran einen automatischen Start von CUPS einzurichten, damit beim Hochfahren CUPS sofort gestartet wird!
 
