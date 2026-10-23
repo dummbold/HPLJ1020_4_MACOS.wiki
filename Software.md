@@ -136,7 +136,7 @@ Wenn ein Pfad ausgegeben wird, für die Druckerwarteschlange Ghostscript auswäh
 
     sudo lpadmin -p HP_LaserJet_1020 -o pdftops-renderer-default=gs
 
-(Falls die Warteschlange anders heißt, HP_LaserJet_1020 durch euren Warteschlangennamen ersetzen. Bei mir hat diese Einstellung. Eine zuvor nicht druckbare PDF-Seite wurde danach problemlos gedruckt ohne Abbruch nach einer Stunde warten.
+(Falls die Warteschlange anders heißt, dann ersetzt _HP_LaserJet_1020_ durch euren Warteschlangennamen. Bei mir hat diese Einstellung geholfen. Zuvor nicht druckbare PDF-Seite wurde danach problemlos gedruckt ohne Abbruch nach einer Stunde Wartezeit.)
 
 ### AirPrint
 
