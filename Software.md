@@ -126,9 +126,9 @@ Diese Änderung macht ihr im Editor _nano_ auf dem Pi. Hier könnt ihr zwar Text
 
 ### OPTIONAL: PDF-Aufbereitung langsam oder bricht ab
 
-Wenn CUPS bei PDF-Druckaufträgen im Druckertreiber auf _pdftops-renderer_ hinweist, muss nicht automatisch etwas nachinstalliert werden. Die Meldung empfiehlt einen anderen PDF→PostScript-Renderer, z.B. Ghostscript. Bei Schwarzweiß-/Graustufenaufträgen kann die Meldung damit zusammenhängen, dass Poppler die Umwandlung nicht unterstützt.
+Wenn CUPS bei PDF-Druckaufträgen im Druckertreiber auf _pdftops-renderer_ hinweist, muss nicht automatisch etwas nachinstalliert werden. Die Meldung empfiehlt einen anderen PDF→PostScript-Renderer, z.B. Ghostscript.
 
-Zunächst muss geprüft werden, ob Ghostscript vorhanden ist:
+Zunächst müsst ihr prüfen, ob Ghostscript vorhanden ist:
 
     command -v gs
 
@@ -136,7 +136,7 @@ Wenn ein Pfad ausgegeben wird, für die Druckerwarteschlange Ghostscript auswäh
 
     sudo lpadmin -p HP_LaserJet_1020 -o pdftops-renderer-default=gs
 
-(Falls die Warteschlange anders heißt, dann ersetzt _HP_LaserJet_1020_ durch euren Warteschlangennamen. Bei mir hat diese Einstellung geholfen. Zuvor nicht druckbare PDF-Seite wurde danach problemlos gedruckt ohne Abbruch nach einer Stunde Wartezeit.)
+(Falls die Warteschlange anders heißt, dann ersetzt _HP_LaserJet_1020_ durch euren Warteschlangennamen. Bei mir hat diese Einstellung geholfen. Zuvor nicht druckbare PDF-Seiten wurden danach problemlos gedruckt ohne Abbruch nach einer Stunde Wartezeit.)
 
 ### AirPrint
 
