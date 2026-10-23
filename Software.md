@@ -124,7 +124,7 @@ Diese definieren die Weiterleitung an das Originalprogramm "_foomatic-rip_". Das
 
 Diese Änderung macht ihr im Editor _nano_ auf dem Pi. Hier könnt ihr zwar Text mit copy&paste einfügen, aber mehr nicht. Ihr müsst den Cursor mit den Pfeiltasten bewegen. Mit Strg-o speichert ihr, mit Strg-x verlasst ihr den Editor! Ist halt alles 1960iger Jahre Unix.
 
-## OPTIONAL: PDF-Aufbereitung langsam oder bricht ab
+### OPTIONAL: PDF-Aufbereitung langsam oder bricht ab
 
 Wenn CUPS bei PDF-Druckaufträgen im Druckertreiber auf _pdftops-renderer_ hinweist, muss nicht automatisch etwas nachinstalliert werden. Die Meldung empfiehlt einen anderen PDF→PostScript-Renderer, z.B. Ghostscript. Bei Schwarzweiß-/Graustufenaufträgen kann die Meldung damit zusammenhängen, dass Poppler die Umwandlung nicht unterstützt.
 
